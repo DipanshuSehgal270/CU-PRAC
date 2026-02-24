@@ -1,0 +1,80 @@
+Git merging is the process of combining changes from one branch into another branch.
+
+It is mostly used to:
+
+Add a completed feature branch into main
+
+Combine bug fixes into the main project
+
+Synchronize work between branches
+
+Merging helps keep the project updated and integrated.
+
+2. Merging Theory
+
+Git merges by combining commit histories.
+
+The branch you are currently on is called the target branch.
+
+The branch you merge from is called the source branch.
+
+Git creates a new merge commit (in most cases).
+
+There are two main types of merge:
+
+Fast-Forward Merge
+
+Happens when there is no new commit in the target branch.
+
+Git simply moves the branch pointer forward.
+
+No new merge commit is created.
+
+Three-Way Merge
+
+Happens when both branches have new commits.
+
+Git creates a new merge commit.
+
+It combines changes using a common ancestor.
+
+3. Merge Conflicts
+
+A conflict happens when:
+
+The same file is changed in both branches.
+
+The same line of code is modified differently.
+
+Git marks the conflict in the file, and you must:
+
+Edit the file manually
+
+Remove conflict markers
+
+Add the file
+
+Commit the merge
+
+4. Common Git Merge Commands
+
+Switch to target branch:
+
+git checkout main
+
+Merge a branch:
+
+git merge branch_name
+
+Abort merge (if conflict occurs):
+
+git merge --abort
+
+See merge conflicts status:
+
+git status
+
+After resolving conflicts:
+
+git add file_name
+git commit
