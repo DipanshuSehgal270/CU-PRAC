@@ -1,0 +1,62 @@
+Git branching allows developers to create separate lines of development within the same project.
+
+The main branch (usually main or master) contains stable code.
+
+Other branches are created to develop features, fix bugs, or test ideas without affecting the main code.
+
+Branches can later be merged back into the main branch.
+
+Branching helps in:
+
+Working on multiple features at the same time
+
+Avoiding conflicts in the main project
+
+Keeping the project organized
+
+2. Basic Branching Theory
+
+A branch is just a pointer to a commit.
+
+When you create a new branch, Git does not copy files; it just creates a new reference.
+
+Merging combines changes from one branch into another.
+
+Conflicts happen when the same part of a file is changed in different branches.
+
+3. Common Git Branch Commands
+
+Check branches:
+
+git branch
+
+Create new branch:
+
+git branch branch_name
+
+Switch to a branch:
+
+git checkout branch_name
+
+Create and switch at the same time:
+
+git checkout -b branch_name
+
+Merge a branch into current branch:
+
+git merge branch_name
+
+Delete a branch:
+
+git branch -d branch_name
+4. Example Workflow
+
+Create a feature branch
+
+Work and commit changes
+
+Switch back to main branch
+
+Merge feature branch
+
+Delete feature branch
