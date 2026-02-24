@@ -1,0 +1,69 @@
+Undoing in Git means reversing changes.
+
+You can undo:
+
+Unstaged changes
+
+Staged changes
+
+Commits
+
+Merges
+
+Important: Git keeps history. Some undo actions are safe, others permanently remove commits. Know the difference.
+
+2. Undoing Working Directory Changes
+
+Discard changes in a file (before staging):
+
+git restore file_name
+
+This resets the file to the last committed version.
+
+3. Undoing Staged Changes
+
+Unstage a file (keep changes in file):
+
+git restore --staged file_name
+
+This removes the file from staging area but does not delete changes.
+
+4. Undoing Commits
+A) Undo last commit (keep changes staged)
+git reset --soft HEAD~1
+B) Undo last commit (keep changes unstaged)
+git reset --mixed HEAD~1
+C) Undo last commit (delete changes completely)
+git reset --hard HEAD~1
+
+--hard is dangerous. Changes are lost permanently.
+
+5. Undo Commit Using Revert (Safe Method)
+
+If the commit is already pushed, do NOT use reset.
+
+Use:
+
+git revert commit_id
+
+This creates a new commit that reverses the changes.
+It is safe for shared repositories.
+
+6. Undo a Merge
+
+Abort merge (if not committed yet):
+
+git merge --abort
+
+Revert a merge commit:
+
+git revert -m 1 merge_commit_id
+7. Conclusion
+
+Git provides multiple ways to undo changes:
+
+restore → undo file changes
+
+reset → rewrite history (careful)
+
+revert → safe undo using new commit
